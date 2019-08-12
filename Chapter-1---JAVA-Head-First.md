@@ -1,0 +1,17 @@
+## Chapter 1 - JAVA Head First
+### Here you can find all excercises:
+
+Ćwiczenia 1A:
+```java
+class Cwiczenie1A {
+	public static void main (String[] args) {
+		int x = 1;
+		while (x < 10) {
+			if (x > 3) {
+			System.out.println("Wielkie X");
+			}
+		x = x + 1;
+		}
+	}
+}
+```
