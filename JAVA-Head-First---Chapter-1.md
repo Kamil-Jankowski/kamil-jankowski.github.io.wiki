@@ -1,4 +1,4 @@
-## Chapter 1 - JAVA Head First
+## JAVA Head First - Chapter 1
 ### Here you can find all excercises:
 
 Moja Pierwsza Aplikacja:
